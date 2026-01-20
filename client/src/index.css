@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+/* Markdown styling */
+.markdown-body {
+  @apply text-gray-800 leading-relaxed;
+}
+
+.markdown-body h1 {
+  @apply text-2xl font-bold mt-6 mb-4 text-gray-900 border-b pb-2;
+}
+
+.markdown-body h2 {
+  @apply text-xl font-semibold mt-5 mb-3 text-gray-800;
+}
+
+.markdown-body h3 {
+  @apply text-lg font-medium mt-4 mb-2 text-gray-700;
+}
+
+.markdown-body p {
+  @apply my-3;
+}
+
+.markdown-body ul, .markdown-body ol {
+  @apply my-3 pl-6;
+}
+
+.markdown-body ul {
+  @apply list-disc;
+}
+
+.markdown-body ol {
+  @apply list-decimal;
+}
+
+.markdown-body li {
+  @apply my-1;
+}
+
+.markdown-body code {
+  @apply bg-gray-100 px-1.5 py-0.5 rounded text-sm font-mono text-pink-600;
+}
+
+.markdown-body pre {
+  @apply bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto my-4;
+}
+
+.markdown-body pre code {
+  @apply bg-transparent text-gray-100 p-0;
+}
+
+.markdown-body table {
+  @apply w-full my-4 border-collapse;
+}
+
+.markdown-body th {
+  @apply bg-gray-100 font-semibold text-left p-3 border border-gray-300;
+}
+
+.markdown-body td {
+  @apply p-3 border border-gray-300;
+}
+
+.markdown-body blockquote {
+  @apply border-l-4 border-gray-300 pl-4 italic text-gray-600 my-4;
+}
+
+.markdown-body hr {
+  @apply my-6 border-gray-300;
+}
+
+.markdown-body a {
+  @apply text-blue-600 hover:underline;
+}
